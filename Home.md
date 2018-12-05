@@ -14,12 +14,6 @@ or if you have ssh set up you can use that url instead:
 
 `git remote add upstream git@github.com:AbhilashG97/Melonicious.git`
 
-***
 
 # Architecture Guidelines 
-Please view [here](#)
-
-***
-
-# Building up the code
-Please view [here](#)
+To know about the architecture that is followed in this project, please view [here](https://github.com/AbhilashG97/Melonicious/wiki/Architecture-Guidelines).
