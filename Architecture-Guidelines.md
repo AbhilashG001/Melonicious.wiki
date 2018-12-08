@@ -1,4 +1,4 @@
-**The architecture to be followed for the Melonicious project will be based on the [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) (Model View View Model) design pattern.**
+**The architecture to be followed for the Melonicious project will be based on the [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) (Model View View-Model) design pattern.**
 
 * **View** ( UI layer ): This is where Activities, Fragment, and other UI standard Android components live. It is devoid of any application logic. It is merely responsible for displaying the data. It also handles the user interactions like clicks, inputs, spinner element selection and triggers the right action in the Presenter if needed.
 
