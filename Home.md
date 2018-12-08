@@ -1,4 +1,4 @@
-> Welcome to the Melonicious wiki!
+## Welcome to the Melonicious wiki!
 
 This page has everything to help you get started with Melonicious development.
 
