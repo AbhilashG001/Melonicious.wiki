@@ -16,4 +16,4 @@ or if you have ssh set up you can use that URL instead:
 
 
 # Architecture Guidelines 
-To know about the design architecture that is being followed in this project, please view [here](https://github.com/AbhilashG97/Melonicious/wiki/Architecture-Guidelines).
+To know about the architectural pattern that is being followed in this project, please view [here](https://github.com/AbhilashG97/Melonicious/wiki/Architecture-Guidelines).
